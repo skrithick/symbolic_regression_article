@@ -2,7 +2,7 @@
 
 **Symbolic regression** is the task of finding a mathematical expression that fits a set of data. For example, drop a ball, record how far it has fallen at a few moments, and the goal is to recover the formula linking time to distance from those numbers alone.
 
-![A table of fall times and distances turned into the formula d = 4.905 × t^2](images/fig1-data-to-formula.png)
+![A table of fall times and distances turned into the formula d = 4.905 × t^2](images/fig1-data-to-formula.svg)
 *Illustrative values, computed from the textbook free-fall formula.*
 
 In ordinary regression, you fix the form of the model, say a straight line `y = ax + b`, and fit its parameters. In symbolic regression, both the structure and the parameters have to be worked out from the data.
@@ -16,7 +16,7 @@ A formula has two parts:
 - The **skeleton** is its shape: which operations and variables appear and how they connect. Here it's `c · t²`.
 - The **constants** are the numbers that fill it in. Here `c = 4.905`.
 
-![The formula drawn as a tree, with the constant highlighted](images/fig2-skeleton-constants.png)
+![The formula drawn as a tree, with the constant highlighted](images/fig2-skeleton-constants.svg)
 *A formula can be drawn as a tree. The tree is the skeleton, and the constant is fitted separately.*
 
 Fitting constants is a job for a numerical optimizer. Finding the skeleton is harder, since it's a search over discrete choices. The number of possible expressions grows exponentially with their length, and unknown constants make matters worse.
